@@ -16,8 +16,7 @@ IMPORTANT
 - Money is text with $ and commas (e.g. "$1,234.00 "). Negative credit lines are in brackets, e.g. "($1,834.00)".
 
 
-Project Site Link 
+<h1> Final Project Dashboard </h1>
 
-Copy this link and bookmark in broswer 
 
 
